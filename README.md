@@ -1,26 +1,31 @@
 # ABHE WEAR — AI Business Growth Assistant
 
-A web-first dashboard and Node.js API foundation for managing ABHE WEAR's Shopify SEO and social content workflow. Android packaging can be added with Capacitor after the web app is configured.
+A mobile-friendly starter dashboard for ABHE WEAR.
 
-## Current starter scope
-- Responsive dashboard for social planning and Shopify SEO tasks
-- Content approval queue: publishing is blocked until a human approves
-- API health endpoint
-- Environment-based configuration; never store social account passwords
-- Integration placeholders for Shopify, Meta, TikTok, YouTube, WhatsApp Business, Google Search Console and Analytics
+## Free mobile setup
+This starter dashboard is a static web app and does not require Replit, Node.js, or a paid app builder.
 
-## Requirements
-- Node.js 20+
-- npm
+1. Open this repository on GitHub.
+2. Open **Settings → Pages**.
+3. Under **Build and deployment**, choose **Deploy from a branch**.
+4. Select branch **main** and folder **/(root)**, then Save.
+5. When GitHub Pages provides a URL, open it on your Android phone in Chrome.
+6. In Chrome, open the menu and choose **Add to Home screen**.
 
-## Run locally
-1. Copy `.env.example` to `.env`.
-2. Run `npm install`.
-3. Run `npm start`.
-4. Open http://localhost:3000.
+## Included in this starter
+- Responsive overview dashboard
+- Social content draft composer
+- Manual approve/reject queue
+- Setup placeholders for Instagram, Facebook Pages, TikTok, YouTube and WhatsApp Business
+- Shopify SEO setup workspace
+- Browser-local draft storage
 
-## Important
-This is the initial working foundation, not a fully connected publishing or SEO automation service. Real integrations require developer app credentials, OAuth consent, platform permissions and, in some cases, business verification or approved API access. Add credentials only to server environment variables. Never commit `.env`.
+## Important limitations
+This is a starter UI, not yet a connected AI automation service. It does not currently publish posts, connect social accounts, call AI models, inspect a live Shopify store, or create a native Android APK. Those require secure backend services, official OAuth/API approvals, and sometimes paid API usage. Do not put passwords, API keys, or access tokens in this repository or browser code.
 
-## Approval policy
-All content is saved as a draft. Publishing endpoints must verify an approved status and valid platform connection before any external publish action is implemented.
+## Planned stages
+1. Secure backend and AI draft generation
+2. Official social platform OAuth and publishing, always behind manual approval
+3. Shopify Admin API integration and real SEO checks
+4. Analytics, scheduling and reporting
+5. Android app packaging using a cloud build workflow
