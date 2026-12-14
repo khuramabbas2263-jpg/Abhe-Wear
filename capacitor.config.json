@@ -1,0 +1,8 @@
+{
+  "appId": "com.abhewear.growth",
+  "appName": "ABHE WEAR",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
