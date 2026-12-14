@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ABHE WEAR | Growth Studio</title>
+<style>
+:root{--ink:#17212b;--muted:#718096;--line:#e8edf2;--paper:#f6f8fa;--white:#fff;--accent:#234d43;--soft:#e8f1ed}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+.shell{display:grid;grid-template-columns:245px 1fr;min-height:100vh}.side{background:#142720;color:#fff;padding:28px 18px}.brand{font-weight:800;letter-spacing:2px;font-size:20px}.subbrand{color:#b7c9c1;font-size:11px;letter-spacing:1.5px;margin-top:5px}.nav{margin-top:42px;display:grid;gap:8px}.nav a{padding:12px 14px;border-radius:9px;color:#d3dfd9;text-decoration:none}.nav a.active,.nav a:hover{background:#29463b;color:#fff}.side-note{margin-top:50px;padding:14px;border:1px solid #496156;border-radius:10px;color:#d3dfd9;font-size:12px;line-height:1.6}
+main{padding:34px;max-width:1400px;width:100%;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:30px}.eyebrow{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:1.4px}.top h1{font-size:28px;margin:6px 0}.status{background:var(--soft);color:var(--accent);padding:9px 13px;border-radius:30px;font-size:12px;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card,.panel{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:20px}.metric{font-size:27px;font-weight:750;margin:13px 0 4px}.muted{color:var(--muted);font-size:13px}.section{margin:28px 0 13px;display:flex;justify-content:space-between;align-items:center}.section h2{font-size:18px;margin:0}.grid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}.panel h3{margin:0 0 8px;font-size:16px}.btn{border:0;background:var(--accent);color:#fff;border-radius:8px;padding:10px 14px;font-weight:650;cursor:pointer}.btn.secondary{background:#eef2f0;color:var(--accent)}textarea,select,input{width:100%;border:1px solid var(--line);border-radius:8px;padding:11px;font:inherit;margin:7px 0 12px;background:white}textarea{min-height:110px;resize:vertical}.draft{border:1px solid var(--line);border-radius:10px;padding:13px;margin-top:12px}.draft p{white-space:pre-wrap;line-height:1.5}.tag{font-size:11px;border-radius:20px;background:#fff2d8;color:#805600;padding:5px 8px}.integration{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:13px}.integration:last-child{border:0}.footer{color:var(--muted);font-size:12px;margin-top:26px}
+@media(max-width:900px){.shell{grid-template-columns:1fr}.side{padding:18px}.nav{display:flex;overflow:auto;margin-top:20px}.nav a{white-space:nowrap}.side-note{display:none}.cards{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}main{padding:22px}}
+@media(max-width:480px){.cards{grid-template-columns:1fr 1fr}.card{padding:14px}.metric{font-size:22px}.top{align-items:flex-start;flex-direction:column}}
+</style></head>
+<body><div class="shell">
+<aside class="side"><div class="brand">ABHE WEAR</div><div class="subbrand">AI GROWTH STUDIO</div>
+<nav class="nav"><a class="active" href="#">Overview</a><a href="#content">Content Studio</a><a href="#approval">Approval Queue</a><a href="#seo">Shopify SEO</a><a href="#integrations">Integrations</a><a href="#reports">Reports</a></nav>
+<div class="side-note"><strong>Approval is ON</strong><br>Nothing is published automatically. Review and approve every post before publishing.</div></aside>
+<main><header class="top"><div><div class="eyebrow">Your brand command center</div><h1>Good growth starts here.</h1><div class="muted">Plan content, improve search visibility and grow ABHE WEAR.</div></div><div class="status">● Human approval required</div></header>
+<section class="cards">
+<div class="card"><div class="muted">Social channels</div><div class="metric">5</div><div class="muted">Ready to connect</div></div>
+<div class="card"><div class="muted">Draft posts</div><div class="metric" id="draftCount">0</div><div class="muted">Awaiting review</div></div>
+<div class="card"><div class="muted">SEO workspace</div><div class="metric">Ready</div><div class="muted">Connect Shopify to begin</div></div>
+<div class="card"><div class="muted">Publishing mode</div><div class="metric">Manual</div><div class="muted">Approval before publishing</div></div>
+</section>
+<div class="section" id="content"><h2>Content studio</h2><span class="muted">Create a draft for review</span></div>
+<div class="grid"><section class="panel"><h3>New social post</h3><label class="muted" for="platform">Platform</label><select id="platform"><option>Instagram</option><option>Facebook Pages</option><option>TikTok</option><option>YouTube</option><option>WhatsApp Business</option></select><label class="muted" for="copy">Post copy</label><textarea id="copy" placeholder="Write your ABHE WEAR launch, product or promotion post..."></textarea><button class="btn" id="save">Save for approval</button><span class="muted" id="notice" style="margin-left:10px"></span></section>
+<section class="panel" id="seo"><h3>Shopify SEO manager</h3><p class="muted">Connect your Shopify store to unlock store-specific audits and product SEO tools.</p><div class="integration"><span>Product titles & meta descriptions</span><span class="tag">Not connected</span></div><div class="integration"><span>Image alt text & collections</span><span class="tag">Not connected</span></div><div class="integration"><span>Sitemap & broken links</span><span class="tag">Not connected</span></div><div class="integration"><span>Search Console & Analytics</span><span class="tag">Not connected</span></div></section></div>
+<div class="section" id="approval"><h2>Approval queue</h2><span class="muted">Review drafts before any publishing</span></div>
+<section class="panel"><div id="drafts"><p class="muted">No drafts yet. Create your first post above.</p></div></section>
+<div class="section" id="integrations"><h2>Connect your platforms</h2><span class="muted">Official account authorization required</span></div>
+<section class="panel" id="integrationList"></section>
+<div class="footer" id="reports">ABHE WEAR AI Growth Assistant · Starter build · Integration credentials are not configured.</div>
+</main></div>
+<script>
+const $=s=>document.querySelector(s);
+async function load(){const [ds,is]=await Promise.all([fetch('/api/drafts').then(r=>r.json()),fetch('/api/integrations').then(r=>r.json())]);$('#draftCount').textContent=ds.filter(d=>d.status==='pending_approval').length;$('#drafts').innerHTML=ds.length?ds.map(d=>'<article class="draft"><div><strong>'+esc(d.platform)+'</strong> &nbsp; <span class="tag">'+esc(d.status.replace('_',' '))+'</span></div><p>'+esc(d.content)+'</p>'+(d.status==='pending_approval'?'<button class="btn" onclick="approve(\''+d.id+'\')">Approve draft</button> <button class="btn secondary" onclick="reject(\''+d.id+'\')">Reject</button>':'')+'</article>').join(''):'<p class="muted">No drafts yet. Create your first post above.</p>';$('#integrationList').innerHTML=is.map(i=>'<div class="integration"><span>'+esc(i.name)+'</span><span class="tag">'+esc(i.status)+'</span></div>').join('')}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+$('#save').onclick=async()=>{const content=$('#copy').value.trim();if(!content){$('#notice').textContent='Please enter post copy.';return}const r=await fetch('/api/drafts',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({platform:$('#platform').value,content})});if(r.ok){$('#copy').value='';$('#notice').textContent='Saved. Approval is required.';load()}else $('#notice').textContent='Could not save draft.'};
+async function approve(id){await fetch('/api/drafts/'+id+'/approve',{method:'POST'});load()}
+async function reject(id){await fetch('/api/drafts/'+id+'/reject',{method:'POST'});load()}
+load();
+</script></body></html>
