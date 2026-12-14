@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f8fa"><title>ABHE WEAR — Growth Assistant</title>
+<style>
+:root{--ink:#142238;--muted:#718096;--line:#e6eaf0;--bg:#f5f7fa;--blue:#315efb;--green:#16845b;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+.shell{display:flex;min-height:100vh}.side{width:250px;background:#fff;border-right:1px solid var(--line);padding:26px 17px;position:fixed;inset:0 auto 0 0}
+.brand{font-size:20px;font-weight:900;letter-spacing:2px;padding:4px 12px 28px}.brand span{display:block;font-size:10px;color:var(--muted);letter-spacing:3px;margin-top:5px}
+.nav{display:grid;gap:6px}.nav button{border:0;background:transparent;text-align:left;padding:12px;border-radius:10px;color:#526176;font-weight:650;cursor:pointer}.nav button.active,.nav button:hover{background:#eef2ff;color:var(--blue)}
+.sidefoot{position:absolute;bottom:22px;left:20px;right:20px;color:var(--muted);font-size:12px;line-height:1.6}
+main{margin-left:250px;width:calc(100% - 250px);padding:30px;max-width:1500px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px}.eyebrow{font-size:11px;letter-spacing:2px;color:var(--blue);font-weight:800}.top h1{margin:7px 0 0;font-size:27px}.pill{background:#e9f7f0;color:var(--green);border-radius:99px;padding:8px 12px;font-size:12px;font-weight:750}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:19px;box-shadow:0 4px 18px #182b4908}.metric small,.muted{color:var(--muted)}.metric strong{display:block;font-size:28px;margin:9px 0 3px}.section{margin-top:23px}.sectionhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.sectionhead h2{font-size:17px;margin:0}.two{display:grid;grid-template-columns:1.3fr 1fr;gap:15px}.platforms{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}.platform{border:1px solid var(--line);border-radius:12px;padding:13px 8px;text-align:center}.platform b{display:block;font-size:12px;margin-top:7px}.platform small{font-size:10px;color:var(--muted)}
+button,.btn{cursor:pointer}.primary{background:var(--blue);color:#fff;border:0;padding:11px 15px;border-radius:10px;font-weight:750}.secondary{background:#fff;border:1px solid var(--line);color:var(--ink);padding:10px 13px;border-radius:10px;font-weight:700}.field{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font:inherit;margin:7px 0 13px;background:#fff}.label{font-size:12px;font-weight:750;color:#526176}.draft{border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:10px}.draft p{white-space:pre-wrap;line-height:1.5}.tag{font-size:11px;background:#fff5df;color:#946200;border-radius:99px;padding:5px 8px}.approved{background:#e9f7f0;color:var(--green)}.hidden{display:none}.notice{font-size:12px;color:var(--muted);line-height:1.6}.view{display:none}.view.active{display:block}.bar{height:8px;background:#edf0f5;border-radius:20px;overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;width:12%;background:var(--blue)}
+@media(max-width:900px){.side{width:76px;padding:18px 8px}.brand{font-size:0;padding:8px 4px 24px}.brand:before{content:'A';font-size:23px}.brand span{display:none}.nav button{font-size:0;text-align:center;padding:13px 5px}.nav button:before{content:attr(data-icon);font-size:18px}.sidefoot{display:none}main{margin-left:76px;width:calc(100% - 76px);padding:20px}.grid{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}.platforms{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:520px){main{padding:15px}.top h1{font-size:21px}.top .pill{font-size:10px}.grid{gap:9px}.card{padding:14px}.metric strong{font-size:23px}.platforms{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside class="side"><div class="brand">ABHE WEAR<span>GROWTH ASSISTANT</span></div>
+<nav class="nav">
+<button class="active" data-view="overview" data-icon="⌂">⌂ &nbsp; Overview</button>
+<button data-view="content" data-icon="✦">✦ &nbsp; Content Studio</button>
+<button data-view="approval" data-icon="✓">✓ &nbsp; Approval Queue</button>
+<button data-view="social" data-icon="◎">◎ &nbsp; Social Channels</button>
+<button data-view="seo" data-icon="⌕">⌕ &nbsp; SEO Manager</button>
+<button data-view="settings" data-icon="⚙">⚙ &nbsp; Settings</button>
+</nav><div class="sidefoot">ABHE WEAR<br>Pakistan first · International next<br><br>Starter dashboard · v0.1</div></aside>
+<main>
+<header class="top"><div><div class="eyebrow">YOUR BRAND COMMAND CENTER</div><h1 id="pageTitle">Overview</h1></div><div class="pill">● Approval required</div></header>
+<section class="view active" id="overview">
+<div class="grid">
+<div class="card metric"><small>Drafts created</small><strong id="draftCount">0</strong><small>Saved on this device</small></div>
+<div class="card metric"><small>Awaiting approval</small><strong id="pendingCount">0</strong><small>Nothing publishes automatically</small></div>
+<div class="card metric"><small>Connected channels</small><strong>0 / 5</strong><small>Connect accounts in next stage</small></div>
+<div class="card metric"><small>SEO checks</small><strong>Ready</strong><small>Store URL not added yet</small></div>
+</div>
+<div class="section two">
+<div class="card"><div class="sectionhead"><h2>Quick actions</h2></div><p class="muted">Create marketing content and review it before publishing.</p><button class="primary" onclick="show('content')">＋ Create social post</button> <button class="secondary" onclick="show('seo')">Open SEO manager</button></div>
+<div class="card"><div class="sectionhead"><h2>Growth checklist</h2></div><p>✓ Brand workspace created</p><p>✓ Approval-first workflow enabled</p><p>○ Connect social accounts</p><p>○ Add Shopify store URL</p><p>○ Run first SEO audit</p></div>
+</div>
+<div class="section card"><div class="sectionhead"><h2>Social channel status</h2><span class="tag">Setup needed</span></div><div class="platforms">
+<div class="platform">◎<b>Instagram</b><small>Not connected</small></div><div class="platform">f<b>Facebook</b><small>Not connected</small></div><div class="platform">♪<b>TikTok</b><small>Not connected</small></div><div class="platform">▶<b>YouTube</b><small>Not connected</small></div><div class="platform">◉<b>WhatsApp</b><small>Not connected</small></div>
+</div></div></section>
+<section class="view" id="content"><div class="card"><h2>Create a social post</h2><p class="notice">This starter version creates editable drafts. AI generation and direct publishing will be connected in later stages.</p>
+<label class="label">Product or campaign</label><input class="field" id="topic" placeholder="e.g. 320 GSM navy hoodie">
+<label class="label">Main details / offer</label><textarea class="field" id="details" rows="3" placeholder="Add fabric, fit, price or launch details. Avoid unverified claims."></textarea>
+<label class="label">Choose channel</label><select class="field" id="channel"><option>Instagram</option><option>Facebook</option><option>TikTok</option><option>YouTube</option><option>WhatsApp</option></select>
+<button class="primary" onclick="makeDraft()">Create draft</button></div></section>
+<section class="view" id="approval"><div class="card"><div class="sectionhead"><h2>Approval queue</h2><span class="tag">Manual approval</span></div><div id="draftList"><p class="muted">No drafts yet. Create your first post in Content Studio.</p></div></div></section>
+<section class="view" id="social"><div class="card"><h2>Social integrations</h2><p class="notice">No social account is connected yet. Use official platform authorization in a future setup step. Never share your social media passwords here.</p><div class="platforms">
+<div class="platform">◎<b>Instagram</b><small>OAuth setup pending</small></div><div class="platform">f<b>Facebook Pages</b><small>OAuth setup pending</small></div><div class="platform">♪<b>TikTok</b><small>OAuth setup pending</small></div><div class="platform">▶<b>YouTube</b><small>OAuth setup pending</small></div><div class="platform">◉<b>WhatsApp Business</b><small>Cloud API setup pending</small></div></div></div></section>
+<section class="view" id="seo"><div class="card"><h2>Shopify SEO Manager</h2><p class="notice">Add your Shopify storefront URL when you purchase your domain or publish your store. This screen is a setup workspace, not a live audit yet.</p><label class="label">Shopify store URL</label><input class="field" id="storeUrl" placeholder="https://your-store.myshopify.com"><label class="label">Target market</label><select class="field"><option>Pakistan first, international later</option><option>Pakistan only</option><option>International</option></select><button class="primary" onclick="saveStore()">Save store details</button><p id="storeStatus" class="notice">No store URL saved.</p><hr style="border:0;border-top:1px solid var(--line);margin:20px 0"><h3>SEO modules planned</h3><p>○ Product title and meta description review</p><p>○ Image alt-text recommendations</p><p>○ Keyword research and content briefs</p><p>○ Broken-link and technical SEO checks</p><p>○ Google Search Console and Analytics connection</p></div></section>
+<section class="view" id="settings"><div class="card"><h2>Workspace settings</h2><p><b>Brand:</b> ABHE WEAR</p><p><b>Platform:</b> Shopify</p><p><b>App target:</b> Android + Web</p><p><b>Publishing:</b> AI draft → your approval → publish</p><p><b>Market:</b> Pakistan first, international later</p><p class="notice">Drafts and settings are stored in this browser on this device. Clearing browser data may erase them. This starter app does not yet connect to external accounts.</p></div></section>
+</main></div>
+<script>
+const $=id=>document.getElementById(id);let drafts=JSON.parse(localStorage.getItem('abheDrafts')||'[]');
+function show(id){document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));$(id).classList.add('active');document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===id));$('pageTitle').textContent=document.querySelector('[data-view="'+id+'"]').textContent.trim()}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.view)));
+function refresh(){ $('draftCount').textContent=drafts.length;$('pendingCount').textContent=drafts.filter(d=>d.status==='Pending').length;let box=$('draftList');if(!drafts.length){box.innerHTML='<p class="muted">No drafts yet. Create your first post in Content Studio.</p>';return}box.innerHTML='';drafts.slice().reverse().forEach(d=>{let el=document.createElement('div');el.className='draft';let h=document.createElement('div');h.innerHTML='<b>'+escapeHtml(d.topic)+'</b> &nbsp; <span class="tag '+(d.status==='Approved'?'approved':'')+'">'+d.status+'</span>';let meta=document.createElement('small');meta.className='muted';meta.textContent=d.channel+' · '+new Date(d.created).toLocaleString();let p=document.createElement('p');p.textContent=d.copy;el.append(h,meta,p);if(d.status==='Pending'){let a=document.createElement('button');a.className='primary';a.textContent='Approve draft';a.onclick=()=>changeStatus(d.id,'Approved');let r=document.createElement('button');r.className='secondary';r.textContent='Reject';r.style.marginLeft='8px';r.onclick=()=>changeStatus(d.id,'Rejected');el.append(a,r)}box.append(el)})}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function makeDraft(){let topic=$('topic').value.trim(),details=$('details').value.trim(),channel=$('channel').value;if(!topic){alert('Please enter a product or campaign name.');return}let copy='Meet '+topic+' from ABHE WEAR. '+details+'\n\nDiscover your everyday style. Message us for details.\n\n#ABHEWEAR #EverydayStyle #PakistanFashion';drafts.push({id:Date.now(),topic,details,channel,copy,status:'Pending',created:new Date().toISOString()});localStorage.setItem('abheDrafts',JSON.stringify(drafts));$('topic').value='';$('details').value='';refresh();show('approval')}
+function changeStatus(id,status){drafts=drafts.map(d=>d.id===id?{...d,status}:d);localStorage.setItem('abheDrafts',JSON.stringify(drafts));refresh()}
+function saveStore(){let u=$('storeUrl').value.trim();if(u&&!/^https?:\/\//i.test(u)){alert('Enter a full URL beginning with https://');return}localStorage.setItem('abheStoreUrl',u);$('storeStatus').textContent=u?'Saved on this device: '+u:'No store URL saved.'}
+let saved=localStorage.getItem('abheStoreUrl');if(saved){$('storeUrl').value=saved;$('storeStatus').textContent=saved?'Saved on this device: '+saved:'No store URL saved.'}refresh();
+</script></body></html>
