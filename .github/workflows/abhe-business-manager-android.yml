@@ -1,0 +1,42 @@
+name: ABHE WEAR Manager Android APK
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'business-manager/**'
+      - '.github/workflows/abhe-business-manager-android.yml'
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: business-manager
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: business-manager/package.json
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Install dependencies
+        run: npm install
+      - name: Prepare web assets
+        run: npm run copy:web
+      - name: Generate Android project
+        run: npx cap add android
+      - name: Sync Android project
+        run: npx cap sync android
+      - name: Build debug APK
+        working-directory: business-manager/android
+        run: chmod +x gradlew && ./gradlew assembleDebug
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: abhe-wear-manager-debug-apk
+          path: business-manager/android/app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 30
